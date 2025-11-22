@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Shop</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+</head>
+<body>
+
+<!-- NAVBAR -->
+<nav class="navbar navbar-expand-lg navbar-light bg-light shadow-sm">
+  <div class="container">
+    <a class="navbar-brand fw-bold" href="index.html">LUXE</a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+
+    <div class="collapse navbar-collapse" id="navbarNav">
+      <ul class="navbar-nav ms-auto">
+        <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+        <li class="nav-item"><a class="nav-link" href="shop.html">Shop</a></li>
+        <li class="nav-item"><a class="nav-link" href="about.html">About</a></li>
+        <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
+      </ul>
+    </div>
+  </div>
+</nav>
+
+<!-- PAGE HEADER -->
+<div class="container text-center my-5">
+    <h1 class="fw-bold">Shop Our Collection</h1>
+    <p class="text-muted">Discover the newest arrivals</p>
+</div>
+
+<!-- FILTER + SORT -->
+<div class="container mb-4">
+    <div class="d-flex justify-content-between">
+        <select class="form-select w-25">
+            <option selected>Sort by</option>
+            <option value="1">Price: Low to High</option>
+            <option value="2">Price: High to Low</option>
+            <option value="3">Newest</option>
+        </select>
+
+        <select class="form-select w-25">
+            <option selected>Filter by</option>
+            <option>Men</option>
+            <option>Women</option>
+            <option>Bags</option>
+            <option>Shoes</option>
+        </select>
+    </div>
+</div>
+
+<!-- PRODUCT GRID -->
+<div class="container">
+    <div class="row g-4">
+
+        <!-- PRODUCT CARD -->
+        <div class="col-md-4">
+            <div class="card border-0 shadow-sm">
+                <img src="https://via.placeholder.com/400" class="card-img-top" alt="Product">
+                <div class="card-body text-center">
+                    <h5 class="card-title">couture1</h5>
+                    <p class="fw-bold">$120</p>
+                    <a href="#" class="btn btn-dark w-100">View Details</a>
+                </div>
+            </div>
+        </div>
+
+        <!-- Duplicate cards for multiple products -->
+        <div class="col-md-4">
+            <div class="card border-0 shadow-sm">
+                <img src="img/download(2).jpeg" class="card-img-top">
+                <div class="card-body text-center">
+                    <h5 class="card-title"> dress</h5>
+                    <p class="fw-bold">$250</p>
+                    <a href="#" class="btn btn-dark w-100">View Details</a>
+                </div>
+            </div>
+        </div>
+ <!-- Duplicate cards for multiple products -->
+        <div class="col-md-4">
+            <div class="card border-0 shadow-sm">
+                <img src="img/download(3).jpeg" class="card-img-top">
+                <div class="card-body text-center">
+                    <h5 class="card-title"> summerdress</h5>
+                    <p class="fw-bold">$250</p>
+                    <a href="#" class="btn btn-dark w-100">View Details</a>
+                </div>
+            </div>
+        </div>
+ <!-- Duplicate cards for multiple products -->
+        <div class="col-md-4">
+            <div class="card border-0 shadow-sm">
+                <img src="img/download(4).jpeg" class="card-img-top">
+                <div class="card-body text-center">
+                    <h5 class="card-title">date dress</h5>
+                    <p class="fw-bold">$100</p>
+                    <a href="#" class="btn btn-dark w-100">View Details</a>
+                </div>
+            </div>
+        </div>
+ <!-- Duplicate cards for multiple products -->
+        <div class="col-md-4">
+            <div class="card border-0 shadow-sm">
+                <img src="img/download.jpeg" class="card-img-top">
+                <div class="card-body text-center">
+                    <h5 class="card-title">beach dress</h5>
+                    <p class="fw-bold">$150</p>
+                    <a href="#" class="btn btn-dark w-100">View Details</a>
+                </div>
+            </div>
+        </div>
+
+        <div class="col-md-4">
+            <div class="card border-0 shadow-sm">
+                <img src="img/download(1).jpeg" class="card-img-top">
+                <div class="card-body text-center">
+                    <h5 class="card-title">cute dress</h5>
+                    <p class="fw-bold">$99</p>
+                    <a href="#" class="btn btn-dark w-100">View Details</a>
+                </div>
+            </div>
+        </div>
+
+    </div>
+</div>
+
+<!-- PAGINATION -->
+<div class="container my-5">
+    <nav>
+        <ul class="pagination justify-content-center">
+            <li class="page-item disabled"><a class="page-link">Previous</a></li>
+            <li class="page-item active"><a class="page-link">1</a></li>
+            <li class="page-item"><a class="page-link">2</a></li>
+            <li class="page-item"><a class="page-link">3</a></li>
+            <li class="page-item"><a class="page-link">Next</a></li>
+        </ul>
+    </nav>
+</div>
+
+
+
+
+
+
+   <!-- FOOTER -->
+  
+<footer class="bg-light text-center text-lg-start border-top mt-5">
+  <div class="container d-flex justify-content-center py-4">
+    <!-- WhatsApp -->
+    <a href="https://wa.me/your-number" target="_blank" class="mx-3">
+      <i class="bi bi-whatsapp" style="font-size: 2rem; color: black;"></i>
+    </a>
+    <!-- Instagram -->
+    <a href="https://instagram.com/yourprofile" target="_blank" class="mx-3">
+      <i class="bi bi-instagram" style="font-size: 2rem; color: black;"></i>
+    </a>
+    <!-- Twitter -->
+    <a href="https://twitter.com/yourprofile" target="_blank" class="mx-3">
+      <i class="bi bi-twitter" style="font-size: 2rem; color: black;"></i>
+    </a>
+  </div>
+  <div class="text-center p-3" style="font-size: 0.9rem; color: #555;">
+    © 2025 LUXE Brand. All rights reserved.
+  </div>
+</footer>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
